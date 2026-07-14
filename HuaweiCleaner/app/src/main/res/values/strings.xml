@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">华为手机管家</string>
+    <string name="memory_clean">内存清理</string>
+    <string name="storage_clean">存储清理</string>
+    <string name="cpu_cool">CPU降温</string>
+    <string name="one_click_optimize">一键优化</string>
+    <string name="scanning">正在扫描…</string>
+    <string name="optimizing">正在优化…</string>
+    <string name="optimize_complete">优化完成</string>
+    <string name="memory_usage">内存使用</string>
+    <string name="storage_usage">存储空间</string>
+    <string name="cpu_temp">CPU温度</string>
+    <string name="background_processes">后台进程</string>
+    <string name="clean_now">立即清理</string>
+    <string name="cache_cleaned">已清理缓存</string>
+    <string name="process_killed">已关闭进程</string>
+    <string name="freed">已释放</string>
+    <string name="device_optimized">手机已优化</string>
+    <string name="usage_stats_permission">需要开启「使用情况访问权限」以监控后台进程</string>
+    <string name="open_settings">去设置</string>
+</resources>
