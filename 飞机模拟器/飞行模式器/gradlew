@@ -1,0 +1,5 @@
+#!/usr/bin/env sh
+# Gradle wrapper script
+# This script is for AIDEpro compatibility
+APP_HOME="$(cd "$(dirname "$0")" && pwd)"
+exec java -jar "$APP_HOME/gradle/wrapper/gradle-wrapper.jar" "$@" 2>/dev/null || echo "Please use AIDEpro to build this project"
